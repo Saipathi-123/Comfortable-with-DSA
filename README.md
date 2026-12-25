@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0018-4sum) |
+| [0451-sort-characters-by-frequency](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0881-boats-to-save-people](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/2248-intersection-of-multiple-arrays) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0392-is-subsequence) |
+| [0451-sort-characters-by-frequency](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0796-rotate-string) |
 | [0925-long-pressed-name](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0925-long-pressed-name) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -71,11 +73,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0451-sort-characters-by-frequency](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0451-sort-characters-by-frequency) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/2248-intersection-of-multiple-arrays) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Counting
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0451-sort-characters-by-frequency) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/2248-intersection-of-multiple-arrays) |
 ## Timsort
 |  |
@@ -121,4 +125,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0796-rotate-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
