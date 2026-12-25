@@ -4,8 +4,12 @@ class Solution(object):
         :type s: str
         :rtype: str
         """
-        freq=Counter(s)
-        sorted_chars=sorted(freq.items(),key=lambda x:x[1],reverse=True)
-        res=[ch*count for ch,count in sorted_chars]
-        return "".join(res)
+        t=set(s)
+        l=[]
+        for i in t:
+            x=i*s.count(i)
+            l.append(x)
+        return ''.join(sorted(l,key=len,reverse=True))
+       
         
+            
