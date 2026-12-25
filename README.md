@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0392-is-subsequence) |
 | [0925-long-pressed-name](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0925-long-pressed-name) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1903-largest-odd-number-in-string](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0011-container-with-most-water) |
 | [0881-boats-to-save-people](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0881-boats-to-save-people) |
+| [1903-largest-odd-number-in-string](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/1903-largest-odd-number-in-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Binary Search
 |  |
