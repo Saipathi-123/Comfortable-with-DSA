@@ -5,19 +5,15 @@ class Solution(object):
         :type n: int
         :rtype: float
         """
-        if n == 0:
-            return 1.0
+        is_negative = n < 0
+        n = abs(n)
         
-        # Handle negative exponents: x^(-n) = (1/x)^n
-        if n < 0:
-            return 1.0 / self.myPow(x, -n)
-        
-        # Recursive step: compute half power once
-        half = self.myPow(x, n // 2)
-        
-        if n % 2 == 0:
-            return half * half
-        else:
-            return half * half * x
-
-    
+        res = 1.0
+        while n > 0:
+            if n % 2 == 1:
+                res *= x
+            n //= 2
+            if n > 0:
+                x *= x
+                
+        return 1.0 / res if is_negative else res
