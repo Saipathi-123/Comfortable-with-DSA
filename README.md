@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0042-trapping-rain-water) |
 | [0392-is-subsequence](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Binary Search
@@ -138,4 +140,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Saipathi-123/Comfortable-with-DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
